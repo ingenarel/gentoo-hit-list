@@ -1,5 +1,5 @@
 package,packageLink,ebuildVersion,sourceVersion,sourceTagsLink,maintainerEmail,repologyEmail
-www-client/chawan,https://github.com/gentoo/guru/tree/dev/www-client/chawan,0.5.3,v0.5.3,https://git.sr.ht/~bptato/chawan/refs,ingenarel_neojesus@disroot.org,https://repology.org/maintainer/ingenarel_neojesus@disroot.org
+www-client/chawan,https://github.com/gentoo/guru/tree/dev/www-client/chawan,0.5.4,v0.5.4,https://git.sr.ht/~bptato/chawan/refs,ingenarel_neojesus@disroot.org,https://repology.org/maintainer/ingenarel_neojesus@disroot.org
 net-news/comitium,https://github.com/gentoo/guru/tree/dev/net-news/comitium,1.8.2,v1.8.2,https://git.sr.ht/~nytpu/comitium/refs,-,-
 gui-apps/swayrbar,https://github.com/gentoo/guru/tree/dev/gui-apps/swayrbar,0.5.0,swayr-0.28.3,https://git.sr.ht/~tsdh/swayr/refs,nicolas.parlant@parhuet.fr,https://repology.org/maintainer/nicolas.parlant@parhuet.fr
 gui-apps/swayr,https://github.com/gentoo/guru/tree/dev/gui-apps/swayr,0.28.3,swayr-0.28.3,https://git.sr.ht/~tsdh/swayr/refs,nicolas.parlant@parhuet.fr,https://repology.org/maintainer/nicolas.parlant@parhuet.fr
